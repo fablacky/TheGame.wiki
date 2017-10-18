@@ -1,0 +1,2 @@
+You have a deck of 98 cards labelled with numbers ranging from 2 to 99 (each number appearing once) and four more cards on your (virtual) table, two card have the value 1 and two cards with the value 100. 
+You have to put all the cards from the deck on top of the 4 cards on the table, that's what you have to do in order to win TheGame!
